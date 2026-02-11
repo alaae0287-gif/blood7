@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blood - Red El Jamil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --blood-red: #880808;
+        --blood-red-bright: #e11d48;
+        --blood-red-dark: #4a0404;
+      }
+      body {
+        font-family: 'El Messiri', 'Montserrat', sans-serif;
+        background: linear-gradient(135deg, var(--blood-red-dark) 0%, var(--blood-red) 100%);
+        color: #ffffff;
+        overflow-x: hidden;
+        min-height: 100vh;
+      }
+      .glass-3d {
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(15px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5),
+                    inset 0 1px 1px rgba(255, 255, 255, 1);
+        border-radius: 2.5rem;
+        color: #1f2937;
+      }
+      .btn-3d-red {
+        background: linear-gradient(145deg, #f43f5e, #e11d48);
+        box-shadow: 0 6px 0 #9f1239, 0 12px 20px rgba(0, 0, 0, 0.3);
+        transition: all 0.1s ease;
+      }
+      .btn-3d-red:active {
+        box-shadow: 0 2px 0 #9f1239, 0 5px 10px rgba(0, 0, 0, 0.2);
+        transform: translateY(4px);
+      }
+      .btn-3d-white {
+        background: linear-gradient(145deg, #ffffff, #f9fafb);
+        box-shadow: 0 6px 0 #d1d5db, 0 12px 20px rgba(0, 0, 0, 0.2);
+        transition: all 0.1s ease;
+      }
+      .btn-3d-white:active {
+        box-shadow: 0 2px 0 #d1d5db, 0 5px 10px rgba(0, 0, 0, 0.1);
+        transform: translateY(4px);
+      }
+      .realistic-drop {
+        filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.5));
+        animation: pulse-drop 2.5s infinite ease-in-out;
+      }
+      @keyframes pulse-drop {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.08); }
+      }
+      @keyframes dash {
+        to { stroke-dashoffset: -100; }
+      }
+      .rtl { direction: rtl; }
+      .ltr { direction: ltr; }
+      
+      /* Professional Blue Map Grid */
+      .map-grid {
+        background-color: #f0f9ff;
+        background-image: radial-gradient(#bae6fd 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: rgba(0,0,0,0.1);
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: var(--blood-red-bright);
+        border-radius: 10px;
+      }
+    </style>
+
+  <link rel="stylesheet" href="/index.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+      }
+    }
+    </script>
+  <script type="module" crossorigin src="/assets/index-DCIjR3uP.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
